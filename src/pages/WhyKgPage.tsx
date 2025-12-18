@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Container } from '../components/ui/container';
 import { Section } from '../components/ui/section';
-import { Button } from '../components/ui/button';
+// import { Button } from '../components/ui/button';
 import IndustryNetworkCarousel from '../components/IndustryNetworkCarousel';
 import InstructorSection from '../components/InstructorSection';
 import {
@@ -13,8 +13,6 @@ import {
     Target,
     Shield,
     Zap,
-    CheckCircle,
-    ArrowRight,
 } from 'lucide-react';
 
 const WhyKgPage = () => {
